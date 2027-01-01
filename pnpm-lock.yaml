@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@hono/zod-validator':
-        specifier: ^0.9.2
-        version: 0.9.2(hono@4.13.26)(zod@4.6.7)
+        specifier: ^0.9.3
+        version: 0.9.3(hono@4.13.26)(zod@4.6.7)
       content-disposition:
         specifier: ^1.1.0
         version: 1.1.0
@@ -706,8 +706,8 @@ packages:
   '@file-type/xml@0.4.3':
     resolution: {integrity: sha512-pGRmkHf+NofNy/52r06HOTsEwdNnBsFEhN6U95s33P+ezuoxZEyBTV9lOB1/Zr0So6/9vDVfWZXLpgd0fy8cOQ==}
 
-  '@hono/zod-validator@0.9.2':
-    resolution: {integrity: sha512-ZQYspiuCcxcy3vPEIegrs+8NcSnDzdQYRzJmu/Y8rZJi0DFJX73IYCK8jXp+ulLRZ/R14LwElylyGURaQWGJaw==}
+  '@hono/zod-validator@0.9.3':
+    resolution: {integrity: sha512-QSFMEU++rM9Y8RYI1KWR7kvHEgC/uIRHsVDYijJ8I1VIyCz9H4nv/x6gC05WhYJeJ5340cgbS9HqD/cpxBv13Q==}
     peerDependencies:
       hono: '>=4.11.2'
       zod: ^3.25.0 || ^4.0.0
@@ -2391,7 +2391,7 @@ snapshots:
       sax: 1.4.1
       strtok3: 10.11.0
 
-  '@hono/zod-validator@0.9.2(hono@4.13.26)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.3(hono@4.13.26)(zod@4.6.7)':
     dependencies:
       hono: 4.13.26
       zod: 4.6.7
